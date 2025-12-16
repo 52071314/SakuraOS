@@ -1,0 +1,9 @@
+{
+  "name": "SakuraOS",
+  "description": "A next-generation WebOS with universal app support, cloud integration, and Gemini AI intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
